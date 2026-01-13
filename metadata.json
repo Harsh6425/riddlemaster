@@ -1,0 +1,8 @@
+{
+  "name": "RiddleMaster",
+  "description": "An interactive real-time scavenger hunt game host powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
